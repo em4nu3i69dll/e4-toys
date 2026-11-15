@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>E4 Toys</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="panel.js" defer></script>
+</head>
+<body>
+    <section class="editor-panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="titulo" hidden>
+        <header class="editor-cabecera">
+            <img class="editor-logo" src="img/e4.png" alt="">
+            <div><h1 id="titulo">E4 Toys</h1><p id="subtitulo"></p></div>
+            <button class="boton-icono" id="cerrar" type="button" aria-label="Cerrar">×</button>
+        </header>
+        <div class="editor-cuerpo">
+            <h2 id="titulo-lado"></h2>
+            <div class="hombros" id="hombros" role="group" aria-labelledby="titulo-lado">
+                <button class="hombro" type="button" data-lado="1"><span></span><strong></strong></button>
+                <button class="hombro" type="button" data-lado="2"><span></span><strong></strong></button>
+            </div>
+            <h2 id="titulo-figuras"></h2>
+            <div class="figuras" id="figuras" role="group" aria-labelledby="titulo-figuras"></div>
+            <div class="acciones">
+                <button class="boton boton-secundario boton-chico" id="retirar" type="button"></button>
+                <button class="boton boton-principal boton-chico" id="equipar" type="button"></button>
+            </div>
+            <p id="estado" class="estado" aria-live="polite"></p>
+        </div>
+    </section>
+</body>
+</html>
