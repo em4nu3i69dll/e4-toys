@@ -3,7 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'e4-toys'
-author 'E4Studios'
+author 'Emanuel Nazareno Duarte (EM4NU3L69dll)'
 description 'E4 Toys | Shoulder collectibles'
 version '1.1.1'
 

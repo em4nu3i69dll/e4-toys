@@ -26,3 +26,7 @@ Figuras de hombro para FiveM. Abrí el menú con `/e4toy`, elegí un lado y equi
 3. Abrí el menú con `/e4toy`.
 
 Los cuatro modelos ya vienen incluidos en `stream/`.
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](AUTORIA.md).
